@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+/downloads/
+/outputs/
+/temp/
+*.env
+config.py.bak

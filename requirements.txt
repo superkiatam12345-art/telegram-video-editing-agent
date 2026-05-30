@@ -1,0 +1,10 @@
+pyTelegramBotAPI
+faster-whisper
+pydub
+moviepy
+noisereduce
+webrtcvad
+torch
+torchaudio
+silero-vad
+ffmpeg-python
